@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xavier Gaye - Développeur Web</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">Xavier Gaye</a>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link active">Accueil</a>
+                <a href="about.html" class="nav-link">À propos</a>
+                <a href="projects.html" class="nav-link">Projets</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <div class="theme-toggle">
+                    <i class="fas fa-moon" id="theme-icon"></i>
+                </div>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Section Hero -->
+    <section class="hero">
+        <div class="hero-background">
+            <div class="particles" id="particles-js"></div>
+        </div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">Xavier Gaye</h1>
+                <h2 class="hero-subtitle">Développeur Web & Créateur de sites modernes</h2>
+                <div class="typing-container">
+                    <p class="typing-text">Je crée des sites <span class="typed-text"></span><span class="cursor">&nbsp;</span></p>
+                </div>
+                <div class="hero-buttons">
+                    <a href="projects.html" class="btn btn-primary">Voir mes projets</a>
+                    <a href="contact.html" class="btn btn-secondary">Me contacter</a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Section À propos (résumé) -->
+    <section class="about-preview section">
+        <div class="container">
+            <h2 class="section-title">À propos de moi</h2>
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="profile.jpg" alt="Xavier Gaye">
+                </div>
+                <div class="about-text">
+                    <p>Développeur web passionné avec une expertise en création de sites web modernes, performants et élégants. Je combine design et fonctionnalité pour offrir une expérience utilisateur exceptionnelle.</p>
+                    <a href="about.html" class="btn btn-outline">En savoir plus</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Projets (résumé) -->
+    <section class="projects-preview section">
+        <div class="container">
+            <h2 class="section-title">Mes projets récents</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="images4.jpg" alt="Projet 1">
+                    </div>
+                    <div class="project-content">
+                        <h3>Site E-commerce</h3>
+                        <p>Plateforme de vente en ligne avec panier et paiement sécurisé.</p>
+                        <a href="projects.html" class="btn btn-small">Voir le projet</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="images2.jpg" alt="Projet 2">
+                    </div>
+                    <div class="project-content">
+                        <h3>Application Web</h3>
+                        <p>Application de gestion de tâches avec interface intuitive.</p>
+                        <a href="projects.html" class="btn btn-small">Voir le projet</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="WhatsApp Image 2025-11-11 à 19.02.23_e8a46ebd.jpg" alt="Projet 3">
+                    </div>
+                    <div class="project-content">
+                        <h3>Portfolio Artistique</h3>
+                        <p>Site vitrine pour artiste avec galerie interactive.</p>
+                        <a href="projects.html" class="btn btn-small">Voir le projet</a>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center">
+                <a href="projects.html" class="btn btn-primary">Voir tous mes projets</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>Xavier Gaye</h3>
+                    <p>Développeur Web & Créateur de sites modernes</p>
+                </div>
+                <div class="footer-links">
+                    <a href="index.html">Accueil</a>
+                    <a href="about.html">À propos</a>
+                    <a href="projects.html">Projets</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-github"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="mailto:xaviergaye824@gmail.com"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Xavier Gaye. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bouton retour en haut -->
+    <button id="back-to-top" class="back-to-top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="main.js"></script>
+</body>
+</html>

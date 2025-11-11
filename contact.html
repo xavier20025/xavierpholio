@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Xavier Gaye</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">Xavier Gaye</a>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Accueil</a>
+                <a href="about.html" class="nav-link">À propos</a>
+                <a href="projects.html" class="nav-link">Projets</a>
+                <a href="contact.html" class="nav-link active">Contact</a>
+                <div class="theme-toggle">
+                    <i class="fas fa-moon" id="theme-icon"></i>
+                </div>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Section Contact -->
+    <section class="contact section">
+        <div class="container">
+            <h2 class="section-title">Contactez-moi</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Travaillons ensemble</h3>
+                    <p>Je suis toujours ouvert à discuter de nouveaux projets, idées créatives ou opportunités pour faire partie de vos visions.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Email</h4>
+                                <p>xaviergaye824@gmail.com</p>
+                                <p>idrissax824@icloud.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Téléphone</h4>
+                                <p>+221 78 836 55 50</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Localisation</h4>
+                                <p>France</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="#" class="social-link">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="contact-form-container">
+                    <form id="contact-form" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Nom complet *</label>
+                            <input type="text" id="name" name="name" required>
+                            <span class="error-message" id="name-error"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Adresse email *</label>
+                            <input type="email" id="email" name="email" required>
+                            <span class="error-message" id="email-error"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Sujet *</label>
+                            <input type="text" id="subject" name="subject" required>
+                            <span class="error-message" id="subject-error"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" rows="6" required></textarea>
+                            <span class="error-message" id="message-error"></span>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+                            <span class="btn-text">Envoyer le message</span>
+                            <div class="btn-loading">
+                                <i class="fas fa-spinner fa-spin"></i>
+                            </div>
+                        </button>
+                    </form>
+                    
+                    <div id="form-message" class="form-message"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>Xavier Gaye</h3>
+                    <p>Développeur Web & Créateur de sites modernes</p>
+                </div>
+                <div class="footer-links">
+                    <a href="index.html">Accueil</a>
+                    <a href="about.html">À propos</a>
+                    <a href="projects.html">Projets</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-github"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="mailto:xaviergaye824@gmail.com"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Xavier Gaye. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bouton retour en haut -->
+    <button id="back-to-top" class="back-to-top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="main.js"></script>
+    <script>
+        // Initialisation d'EmailJS
+        emailjs.init("YOUR_PUBLIC_KEY"); // Remplacez par votre clé publique EmailJS
+
+        document.addEventListener('DOMContentLoaded', function() {
+            const contactForm = document.getElementById('contact-form');
+            const submitBtn = document.getElementById('submit-btn');
+            const btnText = document.querySelector('.btn-text');
+            const btnLoading = document.querySelector('.btn-loading');
+            const formMessage = document.getElementById('form-message');
+
+            // Masquer l'indicateur de chargement au départ
+            btnLoading.style.display = 'none';
+
+            contactForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                // Validation du formulaire
+                if (validateForm()) {
+                    // Afficher l'indicateur de chargement
+                    btnText.style.display = 'none';
+                    btnLoading.style.display = 'inline-block';
+                    submitBtn.disabled = true;
+
+                    // Envoyer l'email via EmailJS
+                    emailjs.sendForm('YOUR_SERVICE_ID', 'YOUR_TEMPLATE_ID', this) // Remplacez par vos IDs
+                        .then(function() {
+                            showMessage('Votre message a été envoyé avec succès! Je vous répondrai dans les plus brefs délais.', 'success');
+                            contactForm.reset();
+                        }, function(error) {
+                            showMessage('Une erreur s\'est produite lors de l\'envoi du message. Veuillez réessayer.', 'error');
+                            console.error('EmailJS Error:', error);
+                        })
+                        .finally(function() {
+                            // Masquer l'indicateur de chargement
+                            btnText.style.display = 'inline-block';
+                            btnLoading.style.display = 'none';
+                            submitBtn.disabled = false;
+                        });
+                }
+            });
+
+            function validateForm() {
+                let isValid = true;
+                const name = document.getElementById('name');
+                const email = document.getElementById('email');
+                const subject = document.getElementById('subject');
+                const message = document.getElementById('message');
+
+                // Réinitialiser les messages d'erreur
+                clearErrors();
+
+                // Validation du nom
+                if (name.value.trim() === '') {
+                    showError('name', 'Le nom est requis');
+                    isValid = false;
+                }
+
+                // Validation de l'email
+                const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                if (email.value.trim() === '') {
+                    showError('email', 'L\'email est requis');
+                    isValid = false;
+                } else if (!emailRegex.test(email.value)) {
+                    showError('email', 'Veuillez entrer un email valide');
+                    isValid = false;
+                }
+
+                // Validation du sujet
+                if (subject.value.trim() === '') {
+                    showError('subject', 'Le sujet est requis');
+                    isValid = false;
+                }
+
+                // Validation du message
+                if (message.value.trim() === '') {
+                    showError('message', 'Le message est requis');
+                    isValid = false;
+                } else if (message.value.trim().length < 10) {
+                    showError('message', 'Le message doit contenir au moins 10 caractères');
+                    isValid = false;
+                }
+
+                return isValid;
+            }
+
+            function showError(fieldId, message) {
+                const errorElement = document.getElementById(fieldId + '-error');
+                const inputElement = document.getElementById(fieldId);
+                
+                errorElement.textContent = message;
+                inputElement.classList.add('error');
+            }
+
+            function clearErrors() {
+                const errorMessages = document.querySelectorAll('.error-message');
+                const inputs = document.querySelectorAll('.form-group input, .form-group textarea');
+                
+                errorMessages.forEach(error => error.textContent = '');
+                inputs.forEach(input => input.classList.remove('error'));
+            }
+
+            function showMessage(message, type) {
+                formMessage.textContent = message;
+                formMessage.className = 'form-message ' + type;
+                formMessage.style.display = 'block';
+
+                // Masquer le message après 5 secondes
+                setTimeout(() => {
+                    formMessage.style.display = 'none';
+                }, 5000);
+            }
+
+            // Alternative avec mailto si EmailJS n'est pas configuré
+            const mailtoForm = document.getElementById('contact-form');
+            mailtoForm.addEventListener('submit', function(e) {
+                // Si EmailJS n'est pas configuré, utiliser mailto
+                if (!emailjs.init) {
+                    e.preventDefault();
+                    const name = document.getElementById('name').value;
+                    const email = document.getElementById('email').value;
+                    const subject = document.getElementById('subject').value;
+                    const message = document.getElementById('message').value;
+                    
+                    const mailtoLink = `mailto:xaviergaye824@gmail.com,idrissax824@icloud.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(`Nom: ${name}\nEmail: ${email}\n\nMessage:\n${message}`)}`;
+                    
+                    window.location.href = mailtoLink;
+                }
+            });
+        });
+    </script>
+</body>
+</html>
